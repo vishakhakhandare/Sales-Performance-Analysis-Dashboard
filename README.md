@@ -62,10 +62,10 @@ The main objectives of this dashboard are to:
 
 The dashboard displays the following important metrics:
 
-- **Total Sales:** 769.20M
+- **Total Sales:** 769M
 - **Total Quantity:** 19K
 - **Transactions:** 4K
-- **Average:** 40.11K
+- **Average:** 40K
 
 ### Dashboard Visualizations
 
